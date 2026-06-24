@@ -38,6 +38,7 @@ const productCards: ProductCardType[] = [
       "Encontrá perfiles adecuados con búsquedas más ágiles",
       "Guardá favoritos y armá selecciones por proyecto",
       "Hacé seguimiento de postulaciones y etapas del proceso",
+      "Creá shortlist claros para presentar",
     ],
     image: "/images/casting.jpg",
     imageAlt: "Dashboard de gestión de casting en La Corriente",
@@ -72,7 +73,7 @@ export default function ProblemSolution() {
 
           <p>
             La Corriente centraliza perfiles profesionales y herramientas de
-            gestión para que talentos, directoras de casting y producciones
+            gestión para que talentos, directores de casting y productores
             trabajen sobre la misma información, con mayor claridad, seguimiento
             y organización
           </p>
