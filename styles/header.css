@@ -1,0 +1,134 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.site-header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header__logo {
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-foreground);
+}
+
+.site-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-header__nav a {
+  text-decoration: none;
+  color: var(--color-foreground);
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+.site-header__nav a:hover {
+  opacity: 0.65;
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-header__login {
+  color: var(--color-foreground);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.site-header__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.25rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--color-tertiary);
+  color: white;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.site-header__button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.site-header__menu-button {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--color-foreground);
+  cursor: pointer;
+}
+
+.site-header__mobile-menu {
+  display: none;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 960px) {
+  .site-header__nav,
+  .site-header__actions {
+    display: none;
+  }
+
+  .site-header__menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .site-header__mobile-menu {
+    display: block;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    background: white;
+  }
+
+  .site-header__mobile-menu nav {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .site-header__mobile-menu a {
+    text-decoration: none;
+    color: var(--color-foreground);
+  }
+
+  .site-header__mobile-cta {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 16px;
+    text-align: center;
+    font-weight: 600;
+    background: var(--color-secondary);
+    color: white !important;
+  }
+
+  .site-header__mobile-cta--dark {
+    background: var(--color-foreground);
+  }
+}

@@ -1,0 +1,66 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 3rem;
+  padding: 0 2rem;
+  border-radius: 3rem;
+  font-family: var(--font-sora);
+  font-weight: 700;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+/* =========================
+   Primary
+========================= */
+
+.button--primary {
+  background: var(--color-primary);
+  color: var(--color-background);
+  border: 2px solid var(--color-primary);
+}
+
+.button--primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+/* =========================
+   Secondary
+========================= */
+
+.button--secondary {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  border: 2px solid var(--color-secondary);
+}
+
+.button--secondary:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Ghost
+========================= */
+
+.button--ghost {
+  background: transparent;
+  color: var(--color-primary);
+  border: 2px solid transparent;
+}
+
+.button--ghost:hover {
+  background: rgba(117, 6, 8, 0.06);
+}
+
+/* =========================
+   Disabled
+========================= */
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
